@@ -59,36 +59,20 @@ export default function AboutSection() {
 
           <motion.div variants={itemVariants} className="space-y-6 executive-paragraph">
             <p>
-              Born and raised in Miami, Florida, I've always been driven by a natural curiosity for solving problems and
-              making a meaningful impact. I originally started college on a pre-nursing path, but it didn't take long
-              for me to realize my true interest was at the intersection of technology and business. That shift led me
-              to pursue a degree in Management Information Systems, which I earned in 2023.
+              I am a business analytics and intelligence professional with experience across financial services,
+              insurance, cybersecurity, and employee experience. My work focuses on transforming complex data into
+              actionable insights, improving operational performance, and developing scalable analytical solutions that
+              support strategic business decisions.
             </p>
             <p>
-              Now, I'm a data analyst with 3+ years of experience helping organizations turn complex data into clear,
-              actionable insights. I've worked on everything from pricing strategy and reporting automation to
-              full-scale dashboard development. My foundation is built on strong technical skills, but my real value
-              comes from bridging data with business goals—translating numbers into stories that drive decisions.
+              With an MBA in Business Analytics, a background in Management Information Systems, and professional
+              certifications in business analysis, data analytics, and Lean Six Sigma, I bring together technical
+              execution, business acumen, and structured problem-solving.
             </p>
             <p>
-              Currently, I'm pursuing my MBA with a concentration in Business Analytics at the University of West Florida (expected 2026), continuing to
-              sharpen my skills in areas like data visualization, process improvement, and Lean Six Sigma methodologies.
-              I've had the opportunity to work as a Data Analyst at Progressive Insurance and as an HRIS Data Analyst at
-              BlueVoyant, where I collaborated with cross-functional teams on high-impact projects that boosted
-              operational efficiency and strengthened business intelligence across the organization.
-            </p>
-            <p>
-              Outside of the 9-to-5, I stay connected to my values through my involvement with Omega Psi Phi Fraternity,
-              Inc.—mentoring youth, serving my community, and promoting academic excellence. I'm also active in
-              professional groups like the PMI Emerald Coast Chapter and the Association for Information Systems at UWF,
-              where I continue to learn, collaborate, and grow both personally and professionally.
-            </p>
-            <p>
-              In addition to analytics, I've developed a strong interest in full-stack web and app development. I've
-              been building hands-on skills in HTML, CSS, JavaScript, React, and Tailwind CSS—along with version control
-              using Git and GitHub. My portfolio site was designed and developed entirely by me, and it reflects both my
-              technical growth and creative approach to problem-solving. Whether it's building interactive dashboards or
-              designing clean, responsive interfaces, I enjoy the process of bringing ideas to life through code.
+              My approach extends beyond dashboard development. I focus on understanding business requirements,
+              establishing meaningful performance measures, developing reliable data models, identifying improvement
+              opportunities, and translating analytical findings into actionable business recommendations.
             </p>
           </motion.div>
 
@@ -97,9 +81,8 @@ export default function AboutSection() {
             className="mt-10 p-6 bg-background rounded-lg border border-border shadow-sm"
           >
             <p className="text-center font-medium">
-              <span className="text-primary font-bold">Key Achievement:</span> Designed 11 automated Tableau dashboards,
-              reducing report generation time from 4–8 hours to 15 minutes, streamlining data reporting and improving
-              efficiency.
+              <span className="text-primary font-bold">Highlights:</span> SQL • ETL Pipelines • Agile • Tableau •
+              Communication Skills • Data Cleaning &amp; Preparation • Data Integrity • Data Warehousing
             </p>
           </motion.div>
         </motion.div>

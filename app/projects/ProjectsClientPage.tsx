@@ -15,11 +15,11 @@ export default function ProjectsClientPage() {
     <div className="container py-12 md:py-16 lg:py-24">
       <div className="max-w-3xl mx-auto mb-12 text-center">
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-serif font-bold mb-4 executive-text-gradient">
-          Data Analysis Projects
+          Analytics Projects &amp; Case Studies
         </h1>
         <p className="text-xl text-muted-foreground">
-          Explore my portfolio of data analysis and business intelligence projects showcasing real-world impact and
-          results.
+          Explore enterprise analytics, business intelligence, and process improvement case studies that translate
+          complex business challenges into actionable intelligence.
         </p>
       </div>
 

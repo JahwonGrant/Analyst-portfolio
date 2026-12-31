@@ -13,8 +13,8 @@ export function SiteFooter() {
               <span className="text-2xl font-serif font-bold executive-text-gradient">Jahwon Grant</span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-xs">
-              Data Analytics & Business Intelligence Leader specializing in transforming complex data into actionable
-              insights.
+              Business Analytics &amp; Intelligence Professional transforming complex business challenges into
+              actionable intelligence.
             </p>
             <div className="flex space-x-4">
               <Link
