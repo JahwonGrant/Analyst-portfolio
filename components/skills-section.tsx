@@ -87,7 +87,7 @@ export default function SkillsSection() {
           <span className="rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">Expertise</span>
           <h2 className="text-3xl font-bold leading-[1.1] sm:text-3xl md:text-5xl">Skills & Proficiencies</h2>
           <p className="max-w-[85%] leading-normal text-muted-foreground sm:text-lg sm:leading-7">
-            My technical skills and expertise in data analysis, visualization, and business intelligence.
+            Technical skills and expertise across business analytics, visualization, and business intelligence.
           </p>
         </div>
 

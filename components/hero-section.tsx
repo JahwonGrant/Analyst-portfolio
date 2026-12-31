@@ -9,7 +9,7 @@ import { ThemeToggle } from "@/components/theme-toggle"
 
 export default function HeroSection() {
   const [typedText, setTypedText] = useState("")
-  const fullText = "Data Analyst & Business Intelligence Specialist"
+  const fullText = "Business Analytics & Intelligence Professional"
 
   useEffect(() => {
     if (typedText.length < fullText.length) {
@@ -30,10 +30,10 @@ export default function HeroSection() {
           <div className="space-y-8 order-2 md:order-1">
             <div>
               <div className="inline-block px-3 py-1 text-sm font-medium rounded-full accent-bg text-primary mb-4 border accent-border">
-                Data-Driven Decision Making
+                Enterprise Analytics · Business Intelligence · Strategy
               </div>
               <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
-                <span className="block text-foreground">Jahwon Grant</span>
+                <span className="block text-foreground">Jahwon Grant, MBA</span>
                 <span className="block h-20 sm:h-24 md:h-28 mt-2">
                   <span className="gradient-text font-bold">
                     {typedText}
@@ -43,8 +43,9 @@ export default function HeroSection() {
               </h1>
             </div>
             <p className="text-xl text-muted-foreground max-w-[600px]">
-              Detail-oriented Data Analyst with 3+ years of experience transforming complex data into actionable
-              insights. Specializing in reporting automation, process improvement, and Lean Six Sigma methodologies.
+              Transforming complex business challenges into actionable intelligence that drives operational excellence,
+              financial performance, and strategic decision-making. Combining business analytics, enterprise reporting,
+              and process improvement to deliver measurable organizational value.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="primary-button">

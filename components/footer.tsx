@@ -14,8 +14,8 @@ export default function Footer() {
             </span>
           </Link>
           <p className="text-sm text-muted-foreground max-w-xs">
-            Data analyst with 3+ years of experience in data analysis, reporting automation, and process improvement
-            using Lean Six Sigma principles.
+            Business analytics and intelligence professional transforming complex business challenges into actionable
+            intelligence.
           </p>
           <div className="flex gap-3">
             <a

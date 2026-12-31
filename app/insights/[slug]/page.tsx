@@ -658,7 +658,7 @@ export default function InsightPage({ params }: { params: { slug: string } }) {
             </div>
             <div>
               <div className="text-sm font-medium">{insight.author}</div>
-              <div className="text-xs text-muted-foreground">Data Analyst & Consultant</div>
+              <div className="text-xs text-muted-foreground">Business Analytics &amp; Intelligence Professional</div>
             </div>
           </div>
         </div>

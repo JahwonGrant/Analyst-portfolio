@@ -4,7 +4,20 @@ import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
 import Script from "next/script"
 import { motion, useAnimation, useInView } from "framer-motion"
-import { ArrowRight, ChevronDown, ExternalLink, BarChart2, Database, TrendingUp, LineChart } from "lucide-react"
+import {
+  ArrowRight,
+  ChevronDown,
+  ExternalLink,
+  BarChart2,
+  Database,
+  TrendingUp,
+  LineChart,
+  Activity,
+  Award,
+  ClipboardList,
+  ShieldCheck,
+  Users,
+} from "lucide-react"
 import Image from "next/image"
 
 import { Button } from "@/components/ui/button"
@@ -147,23 +160,29 @@ function HeroSection() {
           <div className="space-y-8 order-2 md:order-1">
             <motion.div variants={itemVariants} className="space-y-4">
               <span className="inline-block px-3 py-1 text-sm font-medium rounded-full bg-primary/10 text-primary border border-primary/20">
-                Data Analytics Leadership
+                Enterprise Analytics · Business Intelligence · Strategy
               </span>
               <h1 className="executive-heading">
-                <span className="block text-foreground">Jahwon Grant</span>
-                <span className="block executive-text-gradient">Data Analytics & Business Intelligence Leader</span>
+                <span className="block text-foreground">Jahwon Grant, MBA</span>
+                <span className="block executive-text-gradient">Business Analytics & Intelligence Professional</span>
               </h1>
               <p className="executive-paragraph max-w-[600px]">
-                Transforming complex data into strategic insights that drive business growth and operational excellence.
-                MBA candidate with expertise in data visualization, process improvement, and Lean Six Sigma
-                methodologies.
+                Transforming complex business challenges into actionable intelligence that drives operational
+                excellence, financial performance, and strategic decision-making. Combining business analytics,
+                enterprise reporting, and process improvement to deliver measurable organizational value.
               </p>
             </motion.div>
 
             <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="executive-button group">
                 <Link href="#projects">
-                  View My Portfolio
+                  Explore Enterprise Case Studies
+                  <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </Link>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="group">
+                <Link href="#experience">
+                  Professional Experience
                   <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Link>
               </Button>
@@ -224,7 +243,7 @@ function HeroSection() {
             <div className="relative">
               <div className="absolute -inset-0.5 rounded-full bg-gradient-to-r from-primary/30 to-secondary/30 blur-xl opacity-70"></div>
               <div className="relative h-[280px] w-[280px] overflow-hidden rounded-full border-4 border-background bg-muted sm:h-[350px] sm:w-[350px] md:h-[400px] md:w-[400px]">
-                <Image src="/images/headshot.jpg" alt="Jahwon Grant" fill className="object-cover" priority />
+                <Image src="/images/headshot.jpg" alt="Jahwon Grant, MBA" fill className="object-cover" priority />
               </div>
             </div>
           </motion.div>
@@ -298,36 +317,20 @@ function AboutSection() {
 
           <motion.div variants={itemVariants} className="space-y-6 executive-paragraph">
             <p>
-              Born and raised in Miami, Florida, I've always been driven by a natural curiosity for solving problems and
-              making a meaningful impact. I originally started college on a pre-nursing path, but it didn't take long
-              for me to realize my true interest was at the intersection of technology and business. That shift led me
-              to pursue a degree in Management Information Systems, which I earned in 2023.
+              I am a business analytics and intelligence professional with experience across financial services,
+              insurance, cybersecurity, and employee experience. My work focuses on transforming complex data into
+              actionable insights, improving operational performance, and developing scalable analytical solutions that
+              support strategic business decisions.
             </p>
             <p>
-              Now, I'm a data analyst with 3+ years of experience helping organizations turn complex data into clear,
-              actionable insights. I've worked on everything from pricing strategy and reporting automation to
-              full-scale dashboard development. My foundation is built on strong technical skills, but my real value
-              comes from bridging data with business goals—translating numbers into stories that drive decisions.
+              With an MBA in Business Analytics, a background in Management Information Systems, and professional
+              certifications in business analysis, data analytics, and Lean Six Sigma, I bring together technical
+              execution, business acumen, and structured problem-solving.
             </p>
             <p>
-              Currently, I'm pursuing my MBA with a concentration in Business Analytics (expected 2026), continuing to
-              sharpen my skills in areas like data visualization, process improvement, and Lean Six Sigma methodologies.
-              I've had the opportunity to work as a Data Analyst at Progressive Insurance and as an HRIS Data Analyst at
-              BlueVoyant, where I collaborated with cross-functional teams on high-impact projects that boosted
-              operational efficiency and strengthened business intelligence across the organization.
-            </p>
-            <p>
-              Outside of the 9-to-5, I stay connected to my values through my involvement with Omega Psi Phi Fraternity,
-              Inc.—mentoring youth, serving my community, and promoting academic excellence. I'm also active in
-              professional groups like the PMI Emerald Coast Chapter and the Association for Information Systems at UWF,
-              where I continue to learn, collaborate, and grow both personally and professionally.
-            </p>
-            <p>
-              In addition to analytics, I've developed a strong interest in full-stack web and app development. I've
-              been building hands-on skills in HTML, CSS, JavaScript, React, and Tailwind CSS—along with version control
-              using Git and GitHub. My portfolio site was designed and developed entirely by me, and it reflects both my
-              technical growth and creative approach to problem-solving. Whether it's building interactive dashboards or
-              designing clean, responsive interfaces, I enjoy the process of bringing ideas to life through code.
+              My approach extends beyond dashboard development. I focus on understanding business requirements,
+              establishing meaningful performance measures, developing reliable data models, identifying improvement
+              opportunities, and translating analytical findings into actionable business recommendations.
             </p>
           </motion.div>
 
@@ -382,25 +385,60 @@ function ExpertiseSection() {
 
   const expertiseAreas = [
     {
-      title: "Data Analysis",
+      title: "Enterprise Business Intelligence & Reporting",
       description:
-        "Expert in statistical techniques, data modeling, and advanced analytics for comprehensive insights.",
-      icon: Database,
-    },
-    {
-      title: "Data Visualization",
-      description: "Creating impactful visualizations with Tableau and effective data storytelling techniques.",
-      icon: BarChart2,
-    },
-    {
-      title: "Process Improvement",
-      description: "Leveraging Lean Six Sigma principles to streamline processes and reduce inefficiencies.",
-      icon: TrendingUp,
-    },
-    {
-      title: "Business Intelligence",
-      description: "Translating data insights into strategic business recommendations and KPIs.",
+        "Designing enterprise reporting solutions and automated dashboards that give stakeholders reliable visibility into performance.",
       icon: LineChart,
+      footing: "Professional experience",
+    },
+    {
+      title: "Business Analysis & Requirements Management",
+      description:
+        "Gathering and documenting business requirements, translating stakeholder needs into clear analytical scope and measurable outcomes.",
+      icon: ClipboardList,
+      footing: "Professional experience",
+    },
+    {
+      title: "Operational Performance & Process Improvement",
+      description:
+        "Applying Lean Six Sigma methods and structured problem-solving to streamline workflows and strengthen operational performance.",
+      icon: TrendingUp,
+      footing: "Professional experience",
+    },
+    {
+      title: "Data Modeling, Integration & Automation",
+      description:
+        "Building reliable data models and ETL pipelines that integrate cross-departmental data and automate recurring reporting.",
+      icon: Database,
+      footing: "Professional experience",
+    },
+    {
+      title: "Forecasting & Predictive Analytics",
+      description:
+        "Developing capabilities in forecasting and predictive modeling to support forward-looking planning and proactive decision-making.",
+      icon: Activity,
+      footing: "Developing capability",
+    },
+    {
+      title: "Financial & Strategic Decision Support",
+      description:
+        "Supporting financial performance and strategic planning with analysis, meaningful performance measures, and data-backed recommendations.",
+      icon: BarChart2,
+      footing: "Professional experience",
+    },
+    {
+      title: "Workforce & Employee Experience Analytics",
+      description:
+        "Analyzing workforce and employee experience data to inform HR reporting, operational decisions, and organizational effectiveness.",
+      icon: Users,
+      footing: "Professional experience",
+    },
+    {
+      title: "Data Quality, Governance & Performance Measurement",
+      description:
+        "Establishing data quality checks, consistent definitions, and meaningful measures that keep reporting accurate and trustworthy.",
+      icon: ShieldCheck,
+      footing: "Professional experience",
     },
   ]
 
@@ -422,8 +460,9 @@ function ExpertiseSection() {
             </span>
             <h2 className="executive-heading">Areas of Specialization</h2>
             <p className="executive-paragraph max-w-2xl mx-auto mt-4">
-              My professional expertise spans multiple domains of data analytics and business intelligence, delivering
-              measurable results and driving strategic decision-making.
+              Professional experience and developing capabilities across business intelligence, business analysis,
+              process improvement, and data modeling, applied to operational performance and strategic
+              decision-making.
             </p>
             <div className="w-20 h-1 bg-accent mx-auto mt-6"></div>
           </motion.div>
@@ -440,6 +479,7 @@ function ExpertiseSection() {
                 </div>
                 <h3 className="text-xl font-serif font-medium mb-3">{area.title}</h3>
                 <p className="text-muted-foreground">{area.description}</p>
+                <p className="mt-4 text-xs font-medium uppercase tracking-wider text-primary/80">{area.footing}</p>
               </motion.div>
             ))}
           </motion.div>
@@ -523,12 +563,12 @@ function ProjectsSection() {
         <motion.div ref={ref} variants={containerVariants} initial="hidden" animate={controls}>
           <motion.div variants={itemVariants} className="text-center mb-16">
             <span className="inline-block px-3 py-1 text-sm font-medium rounded-full bg-primary/10 text-primary border border-primary/20 mb-4">
-              Portfolio
+              Case Studies
             </span>
-            <h2 className="executive-heading">Featured Projects</h2>
+            <h2 className="executive-heading">Enterprise Case Studies</h2>
             <p className="executive-paragraph max-w-2xl mx-auto mt-4">
-              A selection of my most impactful data analytics and business intelligence projects that have delivered
-              measurable results.
+              Selected analytics and business intelligence work demonstrating how complex business challenges are
+              translated into actionable intelligence and measurable outcomes.
             </p>
             <div className="w-20 h-1 bg-accent mx-auto mt-6"></div>
           </motion.div>
@@ -575,7 +615,7 @@ function ProjectsSection() {
           <motion.div variants={itemVariants} className="mt-16 text-center">
             <Button asChild size="lg" className="executive-button group">
               <Link href="/projects">
-                View All Projects
+                View All Case Studies
                 <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
             </Button>
@@ -648,17 +688,24 @@ function ExperienceSection() {
 
   const education = [
     {
-      degree: "Master of Business Administration in Business Analytics",
+      degree: "Master of Business Administration (MBA), Business Analytics",
       institution: "University of West Florida",
-      period: "May 2024 - Aug 2026",
-      description: "Specialized in business analytics and data science with focus on strategic analysis.",
+      period: "Completed December 2026",
+      description:
+        "Concentration in Business Analytics, applying analytical methods to business strategy and decision-making.",
     },
     {
-      degree: "Bachelor's in Management Information Systems",
+      degree: "Bachelor of Science, Management Information Systems",
       institution: "University of West Florida",
-      period: "Aug 2017 - May 2023",
+      period: "Completed May 2023",
       description: "Focused on information systems with coursework in calculus and information security.",
     },
+  ]
+
+  const certifications = [
+    "PMI Professional in Business Analysis (PMI-PBA)",
+    "Lean Six Sigma Black Belt (LSSBB)",
+    "CompTIA Data+",
   ]
 
   return (
@@ -673,7 +720,7 @@ function ExperienceSection() {
             </span>
             <h2 className="executive-heading">Experience & Education</h2>
             <p className="executive-paragraph max-w-2xl mx-auto mt-4">
-              My professional journey, educational background, and certifications in data analytics.
+              My professional experience, completed education, and credentials in business analytics and intelligence.
             </p>
             <div className="w-20 h-1 bg-accent mx-auto mt-6"></div>
           </motion.div>
@@ -787,30 +834,18 @@ function ExperienceSection() {
               <motion.div variants={itemVariants} className="mt-12">
                 <div className="bg-background border border-border rounded-lg p-6 shadow-sm">
                   <h4 className="text-xl font-serif font-medium mb-4">Certifications</h4>
-                  <div className="flex items-center gap-4 p-4 bg-primary/5 rounded-lg border border-primary/10">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="24"
-                        height="24"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        className="text-primary"
+                  <div className="space-y-3">
+                    {certifications.map((certification, index) => (
+                      <div
+                        key={index}
+                        className="flex items-center gap-4 p-4 bg-primary/5 rounded-lg border border-primary/10"
                       >
-                        <path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.11"></path>
-                        <circle cx="12" cy="8" r="7"></circle>
-                      </svg>
-                    </div>
-                    <div>
-                      <p className="font-medium">Lean Six Sigma Black Belt (ICBB)</p>
-                      <p className="text-sm text-muted-foreground">
-                        The Council for Six Sigma Certification (CSSC) • Jan 2025
-                      </p>
-                    </div>
+                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
+                          <Award className="h-5 w-5 text-primary" />
+                        </div>
+                        <p className="font-medium">{certification}</p>
+                      </div>
+                    ))}
                   </div>
                 </div>
               </motion.div>

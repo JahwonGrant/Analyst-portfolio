@@ -26,19 +26,22 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Jahwon Grant | Data Analytics & Business Intelligence Leader",
+  title: "Jahwon Grant, MBA | Business Analytics & Intelligence Professional",
   description:
-    "Executive-level data analytics professional specializing in business intelligence, process optimization, and strategic decision-making.",
+    "Business Analytics & Intelligence Professional with an MBA in Business Analytics, combining business analytics, enterprise reporting, and process improvement to drive operational excellence, financial performance, and strategic decision-making.",
   keywords: [
-    "data analytics",
+    "business analytics",
     "business intelligence",
-    "data visualization",
+    "enterprise analytics",
+    "business analysis",
+    "data modeling",
     "process improvement",
     "Lean Six Sigma",
-    "MBA",
-    "executive analytics",
+    "PMI-PBA",
+    "CompTIA Data+",
     "strategic decision-making",
     "Jahwon Grant",
+    "MBA",
   ],
   authors: [{ name: "Jahwon Grant" }],
   creator: "Jahwon Grant",
@@ -46,24 +49,24 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://jahwongrant.com",
-    title: "Jahwon Grant | Data Analytics & Business Intelligence Leader",
+    title: "Jahwon Grant, MBA | Business Analytics & Intelligence Professional",
     description:
-      "Executive-level data analytics professional specializing in business intelligence, process optimization, and strategic decision-making.",
+      "Business Analytics & Intelligence Professional with an MBA in Business Analytics, combining business analytics, enterprise reporting, and process improvement to drive operational excellence, financial performance, and strategic decision-making.",
     siteName: "Jahwon Grant Portfolio",
     images: [
       {
         url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Jahwon Grant - Data Analytics & Business Intelligence Leader",
+        alt: "Jahwon Grant, MBA - Business Analytics & Intelligence Professional",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jahwon Grant | Data Analytics & Business Intelligence Leader",
+    title: "Jahwon Grant, MBA | Business Analytics & Intelligence Professional",
     description:
-      "Executive-level data analytics professional specializing in business intelligence, process optimization, and strategic decision-making.",
+      "Business Analytics & Intelligence Professional with an MBA in Business Analytics, combining business analytics, enterprise reporting, and process improvement to drive operational excellence, financial performance, and strategic decision-making.",
     images: ["/images/og-image.jpg"],
     creator: "@jahwongrant",
   },
